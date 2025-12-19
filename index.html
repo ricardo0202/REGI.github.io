@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Generador de Contraseñas | Ricardo Maldonado</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <header>
+            <h1>🔐 Password Generator</h1>
+            <p>Ricardo Maldonado</p>
+        </header>
+
+        <div class="output">
+            <input type="text" id="passwordOutput" readonly>
+            <button id="copyBtn">📋</button>
+        </div>
+
+        <div class="strength">
+            <div class="strength-bar" id="strengthBar"></div>
+            <span id="strengthText">Fuerza: -</span>
+        </div>
+
+        <form id="generatorForm">
+            <label>
+                Longitud: <span id="lengthValue">12</span>
+                <input type="range" id="length" min="6" max="32" value="12">
+            </label>
+
+            <div class="options">
+                <label><input type="checkbox" id="upper" checked> Mayúsculas</label>
+                <label><input type="checkbox" id="lower" checked> Minúsculas</label>
+                <label><input type="checkbox" id="numbers" checked> Números</label>
+                <label><input type="checkbox" id="symbols"> Símbolos</label>
+            </div>
+
+            <button type="submit">Generar</button>
+        </form>
+
+        <section class="history">
+            <h3>Historial</h3>
+            <ul id="historyList"></ul>
+            <button id="clearHistory">Limpiar</button>
+        </section>
+    </div>
+</div>
+
+<div class="toast" id="toast">Contraseña copiada</div>
+
+<script src="script.js"></script>
+</body>
+</html>
